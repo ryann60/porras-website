@@ -1,7 +1,3 @@
-<!-- 
- request quote Event date form - add js validation for pass dates to be invalid
- -->
-
 <!doctype html>
 <html lang="en">
   <head>
@@ -14,6 +10,7 @@
       Ever After Events | Weddings, Birthdays, Corporate Events & Parties
     </title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="script.js" defer></script>
   </head>
   <body>
     <header>
@@ -232,12 +229,14 @@
             <option>Birthday</option>
             <option>Corporate event</option>
             <option>Party</option>
+            <option>Anniversary</option>
             <option>Debut</option>
             <option>Others</option>
           </select>
 
           <label for="date">Event date</label>
           <input type="date" id="date" name="date">
+          <small id="dateMessage" role="status"></small>
 
           <label for="guests">Number of guests</label>
           <input type="number" id="guests" name="guests" min="1">
