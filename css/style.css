@@ -451,3 +451,80 @@ footer a {
     aspect-ratio: 4 / 3;
     object-fit: cover;
 }
+
+@media (max-width: 768px) {
+    html {
+        scroll-padding-top: 0;
+    }
+    p {
+        font-size: 17px;
+    }
+    h1 {
+        font-size: 34px;
+    }
+    #about h2, #services h2, #packages h2, #reviews h2, #quote h2, #contact h2, .album h2 {
+        font-size: 36px;
+    }
+    .headnav {
+        position: static;
+        justify-content: center;
+        margin-bottom: 0;
+    }
+    .logo {
+        width: auto;
+        height: 70px;
+    }
+    .nav {
+        font-size: 16px;
+        justify-content: center;
+        margin-right: 0;
+    }
+    .nav a {
+        margin: 5px 10px;
+    }
+    #home, #services, #packages, #quote, #contact, .intro, .album, footer {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    #home, .intro {
+        padding-top: 30px;
+    }
+    #about, #reviews {
+        padding: 50px 20px;
+    }
+    .home, #about {
+        flex-direction: column;
+    }
+    #about div {
+        width: 100%;
+        padding: 0;
+    }
+    .banner {
+        height: 300px;
+        margin-left: 0;
+        margin-top: 20px;
+    }
+    .card, .cardDisplay .card, .review, .contactCard {
+        width: 100%;
+        margin: 10px 0;
+    }
+    .cardDisplay .card {
+        height: auto;
+        margin: 0;
+    }
+    .contactCard {
+        height: auto;
+    }
+    .package {
+        width: 100%;
+        height: auto;
+        padding: 30px;
+        margin: 20px 0;
+    }
+    footer {
+        flex-direction: column;
+    }
+    .footerLinks {
+        text-align: left;
+    }
+}
