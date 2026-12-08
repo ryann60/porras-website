@@ -371,6 +371,10 @@ html {
     font-size: 28px;
     margin-bottom: 10px;
 }
+.contactCard p {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
 footer {
     display: flex;
     flex-wrap: wrap;
